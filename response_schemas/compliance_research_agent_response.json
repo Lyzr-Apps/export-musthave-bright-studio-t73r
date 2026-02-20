@@ -1,0 +1,32 @@
+{
+  "agent_name": "Compliance Research Agent",
+  "agent_id": "6998104e1c7942f1496c578a",
+  "description": "Researches and retrieves destination country export/import regulations, tariff codes, restricted items lists, required certifications, and compliance requirements for Indian exporters",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "destination_country": "string",
+    "trade_agreements": "string",
+    "required_documents": "string",
+    "hs_codes": "string",
+    "restricted_items": "string",
+    "certifications_needed": "string",
+    "duty_rates": "string",
+    "special_requirements": "string",
+    "regulatory_contacts": "string",
+    "compliance_summary": "string"
+  },
+  "example_response": {
+    "destination_country": "United States",
+    "trade_agreements": "India-US Trade Policy Forum, GSP (expired but under review)",
+    "required_documents": "Shipping Bill, Commercial Invoice, Packing List, Certificate of Origin, Bill of Lading, Insurance Certificate",
+    "hs_codes": "Applicable HS codes based on product classification",
+    "restricted_items": "Items flagged under SCOMET list or US ITAR/EAR restrictions",
+    "certifications_needed": "FDA certification for food items, CPSC for consumer products",
+    "duty_rates": "MFN duty rates applicable, no preferential rates currently",
+    "special_requirements": "ISF filing required 24 hours before vessel departure",
+    "regulatory_contacts": "US CBP, FDA, relevant Indian DGFT contacts",
+    "compliance_summary": "Overall compliance assessment and key action items"
+  }
+}

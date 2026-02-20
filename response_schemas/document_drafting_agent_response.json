@@ -1,0 +1,28 @@
+{
+  "agent_name": "Document Drafting Agent",
+  "agent_id": "6998104f849501fb4267fb99",
+  "description": "Generates complete sets of export documents including shipping bills, commercial invoices, packing lists, certificates of origin, bills of lading, and other required trade documents for Indian exporters",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "shipping_bill": "string",
+    "commercial_invoice": "string",
+    "packing_list": "string",
+    "certificate_of_origin": "string",
+    "bill_of_lading": "string",
+    "additional_documents": "string",
+    "document_references": "string",
+    "notes_and_warnings": "string"
+  },
+  "example_response": {
+    "shipping_bill": "Complete shipping bill with exporter details, consignee, port codes, HS codes, FOB values",
+    "commercial_invoice": "Commercial invoice with Incoterms (CIF/FOB), payment terms (LC/TT), itemized details",
+    "packing_list": "Detailed packing list with carton counts, net/gross weights, dimensions",
+    "certificate_of_origin": "Certificate of origin in appropriate format (Form A, bilateral FTA form)",
+    "bill_of_lading": "Bill of lading template with shipper, consignee, notify party, container details",
+    "additional_documents": "Insurance certificate, inspection certificate, or other required documents",
+    "document_references": "Cross-reference table linking invoice numbers, dates, and document IDs",
+    "notes_and_warnings": "Important notes about document submission deadlines and requirements"
+  }
+}

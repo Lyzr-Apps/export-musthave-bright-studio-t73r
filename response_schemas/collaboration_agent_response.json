@@ -1,0 +1,38 @@
+{
+  "agent_name": "Collaboration Agent",
+  "agent_id": "6998106f1c7942f1496c5790",
+  "description": "Manages document sharing workflows, stakeholder communication, collaboration tracking, and document verification coordination between exporters, suppliers, and buyers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_type": "string",
+    "stakeholders_involved": "string",
+    "documents_shared": "string",
+    "permissions_granted": "string",
+    "verification_status": "string",
+    "notifications_sent": "string",
+    "activity_log": "string",
+    "pending_actions": "string",
+    "next_steps": "string"
+  },
+  "example_response": {
+    "action_type": "Document Sharing",
+    "stakeholders_involved": "Exporter (ABC Exports), Buyer (XYZ Corp), CHA (Global Logistics)",
+    "documents_shared": "Commercial Invoice #INV-2026-001, Packing List #PL-2026-001",
+    "permissions_granted": "Buyer: View + Comment, CHA: View + Edit",
+    "verification_status": "Commercial Invoice: Verified by buyer, Packing List: Pending buyer review",
+    "notifications_sent": "Email notification sent to buyer for packing list review",
+    "activity_log": "2026-02-20 10:00 - Documents shared with buyer; 2026-02-20 10:05 - Buyer acknowledged receipt",
+    "pending_actions": "Buyer to verify packing list; CHA to confirm shipping bill details",
+    "next_steps": "Follow up with buyer if packing list not verified within 48 hours"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

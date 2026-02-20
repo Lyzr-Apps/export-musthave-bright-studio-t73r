@@ -1,0 +1,86 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "Export Shipment Details", "nodeCategory": "input"},
+      {"id": "manager_agent", "type": "Agent", "label": "Export Document Manager", "nodeCategory": "agent"},
+      {"id": "compliance_agent", "type": "Agent", "label": "Compliance Research Agent", "nodeCategory": "agent"},
+      {"id": "drafting_agent", "type": "Agent", "label": "Document Drafting Agent", "nodeCategory": "agent"},
+      {"id": "validation_agent", "type": "Agent", "label": "Validation Agent", "nodeCategory": "agent"},
+      {"id": "collaboration_input", "type": "Input", "label": "Collaboration Request", "nodeCategory": "input"},
+      {"id": "collaboration_agent", "type": "Agent", "label": "Collaboration Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Document Package Output", "nodeCategory": "end"},
+      {"id": "collab_output", "type": "Output", "label": "Collaboration Output", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "manager_agent"},
+      {"source": "manager_agent", "target": "compliance_agent"},
+      {"source": "manager_agent", "target": "drafting_agent"},
+      {"source": "manager_agent", "target": "validation_agent"},
+      {"source": "compliance_agent", "target": "output_node"},
+      {"source": "drafting_agent", "target": "output_node"},
+      {"source": "validation_agent", "target": "output_node"},
+      {"source": "collaboration_input", "target": "collaboration_agent"},
+      {"source": "collaboration_agent", "target": "collab_output"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6998104e1c7942f1496c578a",
+      "name": "Compliance Research Agent",
+      "description": "Researches and retrieves destination country export/import regulations, tariff codes, restricted items lists, required certifications, and compliance requirements for Indian exporters",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "managed_by": "6998106f5c2b0725089691ff"
+    },
+    {
+      "agent_id": "6998104f849501fb4267fb99",
+      "name": "Document Drafting Agent",
+      "description": "Generates complete sets of export documents including shipping bills, commercial invoices, packing lists, certificates of origin, bills of lading, and other required trade documents for Indian exporters",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "managed_by": "6998106f5c2b0725089691ff"
+    },
+    {
+      "agent_id": "6998104fd223b2279bfea1da",
+      "name": "Validation Agent",
+      "description": "Cross-checks and validates all export documents against regulatory requirements, ensuring consistency across the document set, flagging discrepancies, and providing a compliance score",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "managed_by": "6998106f5c2b0725089691ff"
+    },
+    {
+      "agent_id": "6998106f5c2b0725089691ff",
+      "name": "Export Document Manager",
+      "description": "Orchestrates the complete export document generation workflow by coordinating compliance research, document drafting, and validation sub-agents to produce a comprehensive, validated export document package",
+      "role": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "managed_agents": [
+        "6998104e1c7942f1496c578a",
+        "6998104f849501fb4267fb99",
+        "6998104fd223b2279bfea1da"
+      ]
+    },
+    {
+      "agent_id": "6998106f1c7942f1496c5790",
+      "name": "Collaboration Agent",
+      "description": "Manages document sharing workflows, stakeholder communication, collaboration tracking, and document verification coordination between exporters, suppliers, and buyers",
+      "role": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.9
+    }
+  ]
+}

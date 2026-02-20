@@ -1,0 +1,30 @@
+{
+  "agent_name": "Validation Agent",
+  "agent_id": "6998104fd223b2279bfea1da",
+  "description": "Cross-checks and validates all export documents against regulatory requirements, ensuring consistency across the document set, flagging discrepancies, and providing a compliance score",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "compliance_score": "string",
+    "critical_issues": "string",
+    "warnings": "string",
+    "info_items": "string",
+    "cross_check_results": "string",
+    "field_validation": "string",
+    "regulatory_compliance": "string",
+    "recommended_corrections": "string",
+    "overall_assessment": "string"
+  },
+  "example_response": {
+    "compliance_score": "85",
+    "critical_issues": "HS code mismatch between shipping bill and commercial invoice",
+    "warnings": "Insurance certificate value does not cover 110% of CIF value as recommended",
+    "info_items": "Certificate of origin format is non-preferential; consider checking FTA eligibility",
+    "cross_check_results": "Quantities match across all documents; weights consistent; values aligned",
+    "field_validation": "All mandatory fields present; port code verified; IEC number format correct",
+    "regulatory_compliance": "DGFT requirements met; destination country import requirements satisfied",
+    "recommended_corrections": "Update HS code on shipping bill to match invoice; increase insurance coverage",
+    "overall_assessment": "Documents are mostly compliant with 2 critical issues to resolve before submission"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agent_ids": {
+    "compliance_research_agent": "6998104e1c7942f1496c578a",
+    "document_drafting_agent": "6998104f849501fb4267fb99",
+    "validation_agent": "6998104fd223b2279bfea1da",
+    "export_document_manager": "6998106f5c2b0725089691ff",
+    "collaboration_agent": "6998106f1c7942f1496c5790"
+  },
+  "manager_subagent_mapping": {
+    "6998106f5c2b0725089691ff": [
+      "6998104e1c7942f1496c578a",
+      "6998104f849501fb4267fb99",
+      "6998104fd223b2279bfea1da"
+    ]
+  },
+  "independent_agents": [
+    "6998106f1c7942f1496c5790"
+  ],
+  "rag_ids": {},
+  "schedule_ids": {}
+}

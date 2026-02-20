@@ -1,0 +1,36 @@
+{
+  "agent_name": "Export Document Manager",
+  "agent_id": "6998106f5c2b0725089691ff",
+  "description": "Orchestrates the complete export document generation workflow by coordinating compliance research, document drafting, and validation sub-agents to produce a comprehensive, validated export document package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "compliance_research": "string",
+    "generated_documents": "string",
+    "validation_results": "string",
+    "compliance_score": "string",
+    "critical_issues": "string",
+    "action_items": "string",
+    "document_summary": "string",
+    "next_steps": "string"
+  },
+  "example_response": {
+    "compliance_research": "Compliance research completed for destination country with all regulations identified",
+    "generated_documents": "Complete document set generated: Shipping Bill, Commercial Invoice, Packing List, Certificate of Origin, Bill of Lading",
+    "validation_results": "All documents validated with cross-checks completed",
+    "compliance_score": "92",
+    "critical_issues": "No critical issues found",
+    "action_items": "Obtain phytosanitary certificate from local authority before shipment",
+    "document_summary": "6 documents generated covering all regulatory requirements for the shipment",
+    "next_steps": "Submit shipping bill on ICEGATE, obtain customs clearance, arrange vessel booking"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
